@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fig & Olive Bistro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Lato:wght@300;400;700&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 60 60" width="60" height="60">
+                        <circle cx="30" cy="15" r="8" fill="#8B0000"/>
+                        <circle cx="28" cy="13" r="2" fill="#A52A2A"/>
+                        <line x1="30" y1="23" x2="30" y2="35" stroke="#2d5016" stroke-width="2"/>
+                        <ellipse cx="22" cy="28" rx="8" ry="4" fill="#2d5016" transform="rotate(-30 22 28)"/>
+                        <ellipse cx="38" cy="28" rx="8" ry="4" fill="#3a6b1e" transform="rotate(30 38 28)"/>
+                        <ellipse cx="20" cy="35" rx="7" ry="3.5" fill="#3a6b1e" transform="rotate(-20 20 35)"/>
+                        <ellipse cx="40" cy="35" rx="7" ry="3.5" fill="#2d5016" transform="rotate(20 40 35)"/>
+                        <ellipse cx="30" cy="42" rx="8" ry="4" fill="#2d5016"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1 class="logo-title">THE FIG & OLIVE</h1>
+                    <p class="logo-subtitle">BISTRO</p>
+                </div>
+            </div>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">HOME</a></li>
+                    <li><a href="#menu" class="nav-link">MENU</a></li>
+                    <li><a href="#about" class="nav-link">ABOUT US</a></li>
+                    <li><a href="#gallery" class="nav-link">GALLERY</a></li>
+                    <li><a href="#reservations" class="nav-link">RESERVATIONS</a></li>
+                    <li><a href="#contact" class="nav-link">CONTACT</a></li>
+                </ul>
+            </nav>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-welcome">WELCOME TO</h2>
+            <h1 class="hero-title">THE FIG & OLIVE BISTRO</h1>
+            <p class="hero-subtitle">FRESH MEDITERRANEAN CUISINE, LOCALLY SOURCED</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">EXPLORE MENU</a>
+                <a href="#reservations" class="btn btn-secondary">BOOK A TABLE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Cards Section -->
+    <section class="info-cards">
+        <div class="container">
+            <div class="cards-wrapper">
+                <div class="info-card" data-aos="fade-up">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&h=350&fit=crop" alt="Our Story">
+                        <div class="card-overlay">
+                            <h3>OUR STORY</h3>
+                            <p>Crafted with Passion & Local Ingredients</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&h=350&fit=crop" alt="Featured Dishes">
+                        <div class="card-overlay">
+                            <h3>FEATURED DISHES</h3>
+                            <p>Fresh pasta, seafood, and seasonal specialties</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb51f3a?w=500&h=350&fit=crop" alt="Reservations">
+                        <div class="card-overlay">
+                            <h3>RESERVATIONS</h3>
+                            <p>Book Your Table online now</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&h=400&fit=crop" alt="Restaurant Interior">
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content" data-aos="fade-left">
+                    <h4 class="section-label">ABOUT US</h4>
+                    <h2 class="section-title">Our Story</h2>
+                    <div class="divider"></div>
+                    <p>Welcome to The Fig & Olive Bistro, where Mediterranean flavors meet locally sourced ingredients. Established in 2015, our restaurant has been a cornerstone of the community, offering an authentic dining experience that celebrates the rich culinary traditions of the Mediterranean.</p>
+                    <p>Our chef, trained in the finest kitchens of Italy and Greece, brings a unique perspective to every dish. We believe in using only the freshest, locally sourced ingredients to create meals that are both delicious and sustainable.</p>
+                    <a href="#" class="btn btn-primary">LEARN MORE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h4 class="section-label center">OUR MENU</h4>
+            <h2 class="section-title center">EXPLORE OUR MENU</h2>
+            <div class="divider center"></div>
+
+            <div class="menu-categories">
+                <div class="menu-category" data-aos="fade-up">
+                    <div class="menu-cat-image">
+                        <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&h=300&fit=crop" alt="Starters">
+                    </div>
+                    <h3>Starters</h3>
+                    <p>Start your meal with our appetizers, olives, Mediterranean dips, and bruschetta.</p>
+                </div>
+                <div class="menu-category" data-aos="fade-up" data-aos-delay="150">
+                    <div class="menu-cat-image">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&h=300&fit=crop" alt="Main Courses">
+                    </div>
+                    <h3>Main Courses</h3>
+                    <p>Choose from exquisite main courses, pastas, grilled meats, and seasonal specialties.</p>
+                </div>
+                <div class="menu-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="menu-cat-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=300&fit=crop" alt="Desserts">
+                    </div>
+                    <h3>Desserts</h3>
+                    <p>Indulge in delectable selections of handcrafted pastries, sorbets, and desserts.</p>
+                </div>
+                <div class="menu-category" data-aos="fade-up" data-aos-delay="450">
+                    <div class="menu-cat-image">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&h=300&fit=crop" alt="Wine List">
+                    </div>
+                    <h3>Wine List</h3>
+                    <p>Choose from our extensive wine collection, reds, whites, rosés, and sparkling options.</p>
+                </div>
+            </div>
+
+            <!-- Featured Menu Items -->
+            <div class="featured-menu">
+                <h3 class="featured-title">Today's Specials</h3>
+                <div class="menu-items-grid">
+                    <div class="menu-item" data-aos="fade-up">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Grilled Mediterranean Sea Bass</h4>
+                                <span class="price">$28</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Fresh sea bass with lemon herb butter, roasted vegetables, and capers</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Truffle Mushroom Risotto</h4>
+                                <span class="price">$24</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Arborio rice with wild mushrooms, truffle oil, and aged parmesan</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Lamb Chops Provençal</h4>
+                                <span class="price">$32</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Herb-crusted lamb chops with ratatouille and rosemary jus</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="300">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Fig & Prosciutto Flatbread</h4>
+                                <span class="price">$18</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Fresh figs, prosciutto di Parma, gorgonzola, and honey drizzle</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="400">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Olive Oil Cake</h4>
+                                <span class="price">$14</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Moist olive oil cake with citrus glaze and whipped mascarpone</p>
+                        </div>
+                    </div>
+                    <div class="menu-item" data-aos="fade-up" data-aos-delay="500">
+                        <div class="menu-item-info">
+                            <div class="menu-item-header">
+                                <h4>Burrata Salad</h4>
+                                <span class="price">$16</span>
+                            </div>
+                            <div class="menu-dots"></div>
+                            <p>Creamy burrata with heirloom tomatoes, basil, and aged balsamic</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h4 class="section-label center">GALLERY</h4>
+            <h2 class="section-title center">A Taste of Our World</h2>
+            <div class="divider center"></div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&h=600&fit=crop" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Restaurant Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=400&fit=crop" alt="Fresh Salad">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Fresh Salad</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=400&fit=crop" alt="Pizza">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Artisan Pizza</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&h=400&fit=crop" alt="Bar Area">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Bar Area</span>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=400&fit=crop" alt="Dessert">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Dessert</span>
+                    </div>
+                </div>
+                <div class="gallery-item wide" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=800&h=400&fit=crop" alt="Outdoor Dining">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Outdoor Dining</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section class="reservations-section" id="reservations">
+        <div class="reservations-overlay"></div>
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-info" data-aos="fade-right">
+                    <h4 class="section-label">RESERVATIONS</h4>
+                    <h2 class="section-title light">Book Your Table</h2>
+                    <div class="divider"></div>
+                    <p>Reserve your table at The Fig & Olive Bistro for an unforgettable dining experience. Whether it's a romantic dinner, family gathering, or business meeting, we have the perfect setting for you.</p>
+                    <div class="reservation-details">
+                        <div class="detail-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h5>Opening Hours</h5>
+                                <p>Mon-Fri: 11:00 AM - 10:00 PM</p>
+                                <p>Sat-Sun: 10:00 AM - 11:00 PM</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p>(555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>reservations@figandolive.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="reservation-form-wrapper" data-aos="fade-left">
+                    <form class="reservation-form" id="reservationForm">
+                        <h3>Make a Reservation</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guests">Number of Guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="">Select</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6 People</option>
+                                    <option value="7">7 People</option>
+                                    <option value="8">8+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <select id="time" name="time" required>
+                                    <option value="">Select Time</option>
+                                    <option value="11:00">11:00 AM</option>
+                                    <option value="11:30">11:30 AM</option>
+                                    <option value="12:00">12:00 PM</option>
+                                    <option value="12:30">12:30 PM</option>
+                                    <option value="13:00">1:00 PM</option>
+                                    <option value="13:30">1:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group full">
+                            <label for="message">Special Requests</label>
+                            <textarea id="message" name="message" rows="3" placeholder="Any dietary requirements or special requests..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary full-width">BOOK NOW</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h4 class="section-label center">TESTIMONIALS</h4>
+            <h2 class="section-title center">What Our Guests Say</h2>
+            <div class="divider center"></div>
+
+            <div class="testimonials-slider" id="testimonialSlider">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"An absolutely wonderful dining experience! The sea bass was cooked to perfection and the ambiance was incredible. We'll definitely be coming back."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=60&h=60&fit=crop&crop=face" alt="Sarah M.">
+                            </div>
+                            <div>
+                                <h5>Sarah M.</h5>
+                                <span>Regular Guest</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The best Mediterranean restaurant in town. Every dish is a masterpiece. The truffle risotto is to die for! Staff is incredibly attentive and friendly."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=60&h=60&fit=crop&crop=face" alt="James R.">
+                            </div>
+                            <div>
+                                <h5>James R.</h5>
+                                <span>Food Critic</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"We celebrated our anniversary here and it was magical. The outdoor patio, the wine selection, and the desserts made our evening absolutely perfect."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=60&h=60&fit=crop&crop=face" alt="Emily & Tom">
+                            </div>
+                            <div>
+                                <h5>Emily & Tom</h5>
+                                <span>Anniversary Dinner</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer class="footer" id="contact">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="footer-logo">
+                            <div class="logo-icon small">
+                                <svg viewBox="0 0 60 60" width="40" height="40">
+                                    <circle cx="30" cy="15" r="8" fill="#8B0000"/>
+                                    <circle cx="28" cy="13" r="2" fill="#A52A2A"/>
+                                    <line x1="30" y1="23" x2="30" y2="35" stroke="#2d5016" stroke-width="2"/>
+                                    <ellipse cx="22" cy="28" rx="8" ry="4" fill="#2d5016" transform="rotate(-30 22 28)"/>
+                                    <ellipse cx="38" cy="28" rx="8" ry="4" fill="#3a6b1e" transform="rotate(30 38 28)"/>
+                                    <ellipse cx="20" cy="35" rx="7" ry="3.5" fill="#3a6b1e" transform="rotate(-20 20 35)"/>
+                                    <ellipse cx="40" cy="35" rx="7" ry="3.5" fill="#2d5016" transform="rotate(20 40 35)"/>
+                                    <ellipse cx="30" cy="42" rx="8" ry="4" fill="#2d5016"/>
+                                </svg>
+                            </div>
+                            <span>The Fig & Olive Bistro</span>
+                        </div>
+                        <h4>Address</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Mediterranean Lane, Suite 100<br>City, State 90210</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-globe"></i> www.thefigandolive.com</p>
+                        <div class="social-links">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Hours</h4>
+                        <ul class="hours-list">
+                            <li><span>Monday - Friday</span><span>11am - 10pm</span></li>
+                            <li><span>Saturday</span><span>10am - 11pm</span></li>
+                            <li><span>Sunday</span><span>10am - 9pm</span></li>
+                            <li><span>Happy Hour</span><span>4pm - 6pm</span></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Find Us</h4>
+                        <div class="map-container">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0977832555!2d-122.4194!3d37.7749!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDQ2JzI5LjYiTiAxMjLCsDI1JzA5LjgiVw!5e0!3m2!1sen!2sus!4v1234567890"
+                                width="100%" 
+                                height="200" 
+                                style="border:0; border-radius: 8px;" 
+                                allowfullscreen="" 
+                                loading="lazy">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 The Fig & Olive Bistro. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="" alt="" id="lightboxImg">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Reservation Confirmed!</h3>
+            <p>Thank you for your reservation. We'll send a confirmation email shortly.</p>
+            <button class="btn btn-primary" id="closeModal">OK, GREAT!</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
